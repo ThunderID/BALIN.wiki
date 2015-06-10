@@ -39,8 +39,8 @@ No.| object name | object type | required| desc
 1. | input_product_sku | input text | yes | input kode sku barang untuk mencara data barang yang akan ditambahkan data inventorinya
 2. | input_number_of_stock | input number | yes | input jumlah stok barang
 
-No.| object name | object type | required| desc
---- | --- | --- | --- | ---
+No.| object name | object type | desc
+--- | --- | --- | --- 
 1. | label_nama_product | label | menampilkan nama produk (join ke tabel products)
 2. | label_current_stock | label | menampilkan stock barang sekarang
 3. | picture_image | image | menampiklan product image
