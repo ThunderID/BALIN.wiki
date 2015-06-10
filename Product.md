@@ -27,7 +27,6 @@ No.| Page name | View name | acl | desc
 1. | add product | create_product | admin | entri barang baru
 2. | edit product | create_product | admin | edit data barang 
 3. | product index | index_product | admin | lihat index data barang 
-4. | product show | show_product | admin | lihat detail data barang 
 
 ## create_product 
 
@@ -74,30 +73,6 @@ No.| object name  | desc
 --- | --- | --- 
 1. | detail | lihat detail barang (product show)
 
-## index_product 
-
-mock up :
-
---on progress--
-
-### labels :
-
-No.| object name  | desc
---- | --- | --- 
-1. | label_product_sku | menampilkan data sku barang
-2. | label_product_name | menampiklan nama barang
-3. | label_product_description | menampilkan deskripsi produk
-4. | label_stock | (join table inventory) menampilkan jumlah stock barang
-5. | label_price | (join table product_price) menampilkan harga barang
-6. | label kategori | (join table category) menampilkan kategori produk
-7. | label_sub category | (join table category) menampilkan data kategori (sub kategori)
-
-### buttons:
-
-No.| object name  | desc
---- | --- | --- 
-1. | add to cart | [user] tambahkan barang dalam cart
-2. | edit | [admin] tombol edit barang 
 
 # Controller
 
@@ -111,7 +86,6 @@ No.| name | desc
 2. | postStore | update/create product 
 3. | getUpdate | show form edit product
 4. | getIndex | show index of product
-5. | getShow | show detail of product
 
 Note :
 
