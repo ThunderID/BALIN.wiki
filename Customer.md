@@ -1,6 +1,8 @@
 # Model
 Model description
+
 name : customer
+
 table : customers
 
 No.| field name | data type | attribute | required | desc
