@@ -43,7 +43,7 @@ No.| object name | object type | desc
 2.| button_courier_cancel | button | cancel and back to prev page
 3.| button_courier_reset | button | reset all input
 
-## show_customer
+## show_courier
 
 ### mock up :
 --on progress--
