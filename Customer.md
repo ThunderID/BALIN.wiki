@@ -103,3 +103,16 @@ No.| object name  | desc
 4. | label_customer_coupon_balance | menampilkan customer coupon balance
 5. | label_customer_coupon_balance_earned | menampilkan total poin yang didapatkan (join coupon_credit_logs)
 6. | label_customer_coupon_balance_spent | menampilkan total poin yang dikeluarkan (join coupon_credit_logs)
+
+# Controller
+
+controller name : customerController
+
+functions :
+No.| name  | desc
+--- | --- | ---
+1. | getIndex | show index customer (join with coupon_credit_logs)
+2. | getCreate | show create form
+3. | postStore| update Customer
+4. | getShow | show detail customer
+5. | getUpdate | show edit customer
