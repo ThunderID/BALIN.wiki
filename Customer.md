@@ -114,6 +114,6 @@ No.| name | desc
 --- | --- | ---
 1. | getIndex | show index customer (join with coupon_credit_logs)
 2. | getCreate | show create form
-3. | postStore| update Customer
+3. | postStore| update/create Customer
 4. | getShow | show detail customer
 5. | getUpdate | show edit customer
