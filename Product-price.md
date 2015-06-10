@@ -2,9 +2,9 @@
 
 Model description
 
-name : Courier
+name : Product_price
 
-table : Couriers
+table : Product_price
 
 No.| field name | data type | attribute | required | desc
 --- | --- | --- | --- | --- | ---
