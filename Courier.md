@@ -34,8 +34,8 @@ name : form_create_courier
 No.| object name | object type | required| desc
 --- | --- | --- | --- | ---
 1. | Input_courier_name | input text | yes | nama kurir
-2. | Input_courier_logo | input upload image | logo kurir
-3. | dropdown_status | dropdown_menu | [hanya pada edit (if has Courierid)]. apakah kurir aktif atau tidak.
+2. | Input_courier_logo | input upload image | no | logo kurir
+3. | dropdown_status | dropdown_menu | yes | [hanya pada edit (if has Courierid)]. apakah kurir aktif atau tidak.
 
 No.| object name | object type | desc
 --- | --- | --- | --- | ---
@@ -68,3 +68,10 @@ No.| name | desc
 3. | posStore | store data to Couriers
 4. | getUpdate | show edit data courier
 
+
+Note : 
+status : saat create baru => di asign dengan nilai aktif.
+
+enum status (toLower) :
+a => active
+d => disabled
