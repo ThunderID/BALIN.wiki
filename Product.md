@@ -116,3 +116,5 @@ No.| name | desc
 Note :
 
 Pembedaan antara front end dan backend
+
+using pivot table product_category
