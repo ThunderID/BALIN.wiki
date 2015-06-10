@@ -88,3 +88,6 @@ if ( date < join_date + 1 year ){
 perhitungan coupon_balance : semua kredit dengan expired_date > now dikurangi semua debet dengan expired_date > now.
 
 ammount : bernilai (+) untuk kredit , (-) untuk debet
+
+Diakses :
+transaksi pembelian barang dengan potongan coupon_code.
