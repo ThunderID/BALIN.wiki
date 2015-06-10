@@ -25,3 +25,5 @@ No.| object name | object type | required| desc
 6. | input_customer_province | input text | yes | untuk input provinsi customer (digabung dalam field address)
 7. | input_customer_country | input text | yes | untuk input negara customer (digabung dalam field address)
 8. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
+9. | input_customer_password | input password | yes | untuk input password customer
+9. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
