@@ -9,8 +9,8 @@ table : Inventory
 No. | field name | data type | attribute | required | desc
 --- | --- | --- | --- | --- | ---
 1. | id | integer(10) | UNSIGNED | yes | index id
-2. | product_id | FK : Products | yes | id dari produk
-3. | number_of_stock | integer | yes | jumlah stok
+2. | product_id | integer(10) | FK : Products | yes | id dari produk
+3. | number_of_stock | integer | integer | yes | jumlah stok
 
 
 #View
