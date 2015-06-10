@@ -39,6 +39,12 @@ No.| object name | object type | required| desc
 3. | amount | input number | yes | input nilai transaksi
 4. | date | input text (date mask) | yes | tanggal transaksi
 
+No.| object name | object type | desc
+--- | --- | --- | --- | ---
+1.| button_courier_submit | button submit | submit form 
+2.| button_courier_cancel | button | cancel and back to prev page
+3.| button_courier_reset | button | reset all input
+
 ## index_coupon_credit_log
 
 ### mock up :
