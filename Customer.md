@@ -71,7 +71,7 @@ No.| object name | object type | desc
 
 ### Labels: 
 No.| object name  | desc
---- | --- | --- | ---
+--- | --- | --- 
 1. | label_customer_name | menampilkan data nama lengkap customer
 2. | label_customer_email | menampilkan data email customer
 3. | label_customer_dob | menampilkan data date of birth customer
@@ -93,8 +93,8 @@ No.| object name  | desc
 --on progress--
 
 ### Labels: 
-
 No.| object name  | desc
+--- | --- | ---
 1. | label_customer_name | menampilkan nama customer
 2. | label_customer_coupon_code | menampilkan coupon code customer
 3. | label_customer_age | menampilkan umur customer
