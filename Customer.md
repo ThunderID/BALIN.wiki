@@ -1,4 +1,5 @@
-Views
+# Views
+View description 
 
 No.| Page name | View name | acl | desc
 --- | --- | --- | --- | ---
@@ -7,16 +8,16 @@ No.| Page name | View name | acl | desc
 3. | Show Profile | Show_customer | user,admin | menampilkan profil pengguna
 4. | Customer Data | Index_customer | admin | menampilkan semua data pelanggan
 
-create_customer
+## create_customer
 
-mock up :
+### mock up :
 
 --on progress--
 
-Form : form_create_customer
+### Form : 
+name : form_create_customer
 
-inputs:
-
+### inputs:
 No.| object name | object type | required| desc
 --- | --- | --- | --- | ---
 1. | input_customer_name | input text | yes | untuk input nama lengkap customer
@@ -30,7 +31,7 @@ No.| object name | object type | required| desc
 9. | input_customer_password | input password | yes | untuk input password customer
 9. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
 
-buttons :
+### buttons :
 
 No.| object name | object type | desc
 --- | --- | --- | --- | ---
