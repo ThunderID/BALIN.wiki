@@ -21,7 +21,6 @@ No.| Page name | View name | acl | desc
 --- | --- | --- | --- | ---
 1. | add stock | create_inventory | admin | menambahkan stok barang
 2. | edit stok | create_inventory | admin | mengedit stok barang
-3. | lihat stok | index_inventory | admin | menampilkan stok barang
 
 ## create_inventory
 
@@ -60,10 +59,9 @@ functions :
 
 No.| name | desc
 --- | --- | ---
-1. | getIndex | show index coupon credit logs (join with coupon_credit_logs)
-2. | getCreate | show form_create_coupon_credit_log
-3. | postStore | update/create Customer
-4. | getUpdate | show form edit stock
+1. | getCreate | show form_create_coupon_credit_log
+2. | postStore | update/create Customer
+3. | getUpdate | show form edit stock
 
 
 Note : 
