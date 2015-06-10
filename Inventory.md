@@ -23,6 +23,35 @@ No.| Page name | View name | acl | desc
 2. | edit stok | create_inventory | admin | mengedit stok barang
 3. | lihat stok | index_inventory | admin | menampilkan stok barang
 
+## create_inventory
+
+mock up :
+
+--on progress--
+
+Form :
+
+name : form_create_inventory
+
+### inputs:
+No.| object name | object type | required| desc
+--- | --- | --- | --- | ---
+1. | input_product_sku | input text | yes | input kode sku barang untuk mencara data barang yang akan ditambahkan data inventorinya
+2. | input_number_of_stock | input number | yes | input jumlah stok barang
+
+No.| object name | object type | required| desc
+--- | --- | --- | --- | ---
+1. | label_nama_product | label | menampilkan nama produk (join ke tabel products)
+2. | label_current_stock | label | menampilkan stock barang sekarang
+3. | picture_image | image | menampiklan product image
+4. | label_sku | label | menampilkan nomer sku barang
+
+No.| object name | object type | desc
+--- | --- | --- | --- | ---
+1.| button_courier_submit | button submit | submit form 
+2.| button_courier_cancel | button | cancel and back to prev page
+
+
 #Controller
 
 controller name : inventoryController
