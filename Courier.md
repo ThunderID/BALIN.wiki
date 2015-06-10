@@ -68,5 +68,3 @@ No.| name | desc
 3. | posStore | store data to Couriers
 4. | getUpdate | show edit data courier
 
-Note : 
-id (courier_id) digunakan sebagai FK dalam tabel shipping
