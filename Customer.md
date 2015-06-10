@@ -66,7 +66,7 @@ No.| object name | object type | desc
 2.| button_customer_cancel | button | cancel and back to prev page
 3.| button_customer_reset | button | reset all input
 
-## Show_customer
+## show_customer
 
 ### mock up :
 --on progress--
@@ -109,7 +109,8 @@ No.| object name  | desc
 controller name : customerController
 
 functions :
-No.| name  | desc
+
+No.| name | desc
 --- | --- | ---
 1. | getIndex | show index customer (join with coupon_credit_logs)
 2. | getCreate | show create form
