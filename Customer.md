@@ -93,6 +93,7 @@ No.| object name  | desc
 --on progress--
 
 ### Labels: 
+
 No.| object name  | desc
 1. | label_customer_name | menampilkan nama customer
 2. | label_customer_coupon_code | menampilkan coupon code customer
