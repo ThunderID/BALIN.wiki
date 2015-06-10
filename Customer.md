@@ -1,5 +1,7 @@
 # Model
 Model description
+name : customer
+table : customers
 
 No.| field name | data type | attribute | required | desc
 --- | --- | --- | --- | --- | ---
@@ -9,14 +11,16 @@ No.| field name | data type | attribute | required | desc
 4. | date_of_birth| date |  | yes  |  tanggal lahir customer
 5. | address | text |  | yes  |  alamat customer
 6. | gender | varchar(255)|  | yes  |  gender customer
-7. | sso_id | varchar(255)| | no |  sso id 
-8. | sso_data | text |  | no |  sso data
-9. | sso_type | varchar(255)|  | no |  sso type
-10. | password | varchar(255)| | yes |    password customer (hashed)
-11. | photo | varchar(255)|  | no |    path dp customer
-12. | coupon_code | varchar(255)|  | no |    unique customer's coupon code 
-13. | coupon_balance | double |  | no |    customer copun balance
-14. | remember_token | varchar(255)|  | no |    remember token
+7. | phone| varchar(255)|  | yes  |  phone customer
+8. | join_date| date|  | yes  |  join date customer
+9. | sso_id | varchar(255)| | no |  sso id 
+10. | sso_data | text |  | no |  sso data
+11. | sso_type | varchar(255)|  | no |  sso type
+12. | password | varchar(255)| | yes |    password customer (hashed)
+13. | photo | varchar(255)|  | no |    path dp customer
+14. | coupon_code | varchar(255)|  | no |    unique customer's coupon code 
+15. | coupon_balance | double |  | no |    customer copun balance
+16. | remember_token | varchar(255)|  | no |    remember token
 
 # View
 View description 
@@ -31,7 +35,6 @@ No.| Page name | View name | acl | desc
 ## create_customer
 
 ### mock up :
-
 --on progress--
 
 ### Form : 
@@ -47,11 +50,12 @@ No.| object name | object type | required| desc
 5. | input_customer_city | input text | yes | untuk input kota customer (digabung dalam field address)
 6. | input_customer_province | input text | yes | untuk input provinsi customer (digabung dalam field address)
 7. | input_customer_country | input text | yes | untuk input negara customer (digabung dalam field address)
-8. | input_customer_gender | radio | yes | untuk input gender customer
-9. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
-10. | input_customer_password | input password | yes | untuk input password customer
-11. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
-12. | input_customer_dp | input image upload| no | untuk input display picture customer
+8. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
+9. | input_customer_gender | radio | yes | untuk input gender customer
+10. | input_customer_phone | input phone| yes | untuk input phone customer
+11. | input_customer_password | input password | yes | untuk input password customer
+12. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
+13. | input_customer_dp | input image upload| no | untuk input display picture customer
 ### buttons :
 
 No.| object name | object type | desc
@@ -59,3 +63,40 @@ No.| object name | object type | desc
 1.| button_customer_submit | button submit | submit form 
 2.| button_customer_cancel | button | cancel and back to prev page
 3.| button_customer_reset | button | reset all input
+
+## Show_customer
+
+### mock up :
+--on progress--
+
+### Labels: 
+No.| object name  | desc
+--- | --- | --- | ---
+1. | label_customer_name | menampilkan data nama lengkap customer
+2. | label_customer_email | menampilkan data email customer
+3. | label_customer_dob | menampilkan data date of birth customer
+4. | image_customer_age |menampilkan umur customer
+5. | label_customer_address | menampilkan alamat lengkap customer
+6. | label_customer_zip | menampilkan data kode pos alamat customer
+7. | label_customer_gender | menampilkan data gender customer
+8. | label_customer_phone | menampilkan nomer telepon customer
+9. | image_customer_dp |menampilkan display picture customer
+10. | label_customer_coupon_code | menampilkan coupon code customer
+11. | label_customer_coupon_balance | menampilkan balance dalam coupon code customer
+12. | label_customer_join_date | menampilkan kapan user mendaftar
+13. | label_customer_coupon_balance_reset | menampilkan kapan coupon balance di reset
+
+
+## index_customer
+
+### mock up :
+--on progress--
+
+### Labels: 
+No.| object name  | desc
+1. | label_customer_name | menampilkan nama customer
+2. | label_customer_coupon_code | menampilkan coupon code customer
+3. | label_customer_age | menampilkan umur customer
+4. | label_customer_coupon_balance | menampilkan customer coupon balance
+5. | label_customer_coupon_balance_earned | menampilkan total poin yang didapatkan (join coupon_credit_logs)
+6. | label_customer_coupon_balance_spent | menampilkan total poin yang dikeluarkan (join coupon_credit_logs)
