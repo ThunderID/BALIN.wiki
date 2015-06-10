@@ -60,7 +60,7 @@ functions :
 No.| name | desc
 --- | --- | ---
 1. | getCreate | show form_create_coupon_credit_log
-2. | postStore | update/create Customer
+2. | postStore | update/create inventory
 3. | getUpdate | show form edit stock
 
 
