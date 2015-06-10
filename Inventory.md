@@ -71,3 +71,5 @@ Note :
 pembelian tervalidasi memotong stock sesuai dengan jumlah barang di table transaction_detail
 
 data stock berdasarkan id ditampilkan pada show product
+
+input SKu digunakan untuk mendapatkan product id
