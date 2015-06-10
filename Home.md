@@ -6,3 +6,22 @@ No.| Page name | View name | acl | desc
 2. | Edit profile | Create_customer | user,admin | update data pengguna lama ke tabel customer
 3. | Show Profile | Show_customer | user,admin | menampilkan profil pengguna
 4. | Customer Data | Index_customer | admin | menampilkan semua data pelanggan
+
+create_customer
+
+mock up :
+
+--on progress--
+
+input :
+
+No.| object name | object type | required| desc
+--- | --- | --- | --- | ---
+1. | input_customer_name | input text | yes | untuk input nama lengkap customer
+2. | input_customer_email | input email | yes | untuk input email customer
+3. | input_customer_dob | input text with date mask | yes | untuk input date of birth customer
+4. | input_customer_address | input text | yes | untuk input alamat customer (digabung dalam field address)
+5. | input_customer_city | input text | yes | untuk input kota customer (digabung dalam field address)
+6. | input_customer_province | input text | yes | untuk input provinsi customer (digabung dalam field address)
+7. | input_customer_country | input text | yes | untuk input negara customer (digabung dalam field address)
+8. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
