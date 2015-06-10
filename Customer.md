@@ -1,4 +1,24 @@
-# Views
+# Model
+Model description
+
+No.| field name | data type | attribute | required | desc
+--- | --- | --- | --- | --- | ---
+1. | id | integer(10)| UNSIGNED | yes |  index id table customer
+2. | name| varchar(255) |  | yes  |  nama customer
+3. | email| varchar(255)|  | yes  |  email customer
+4. | date_of_birth| date |  | yes  |  tanggal lahir customer
+5. | address | text |  | yes  |  alamat customer
+6. | gender | varchar(255)|  | yes  |  gender customer
+7. | sso_id | varchar(255)| | no |  sso id 
+8. | sso_data | text |  | no |  sso data
+9. | sso_type | varchar(255)|  | no |  sso type
+10. | password | varchar(255)| | yes |    password customer (hashed)
+11. | photo | varchar(255)|  | no |    path dp customer
+12. | coupon_code | varchar(255)|  | no |    unique customer's coupon code 
+13. | coupon_balance | double |  | no |    customer copun balance
+14. | remember_token | varchar(255)|  | no |    remember token
+
+# View
 View description 
 
 No.| Page name | View name | acl | desc
@@ -27,10 +47,11 @@ No.| object name | object type | required| desc
 5. | input_customer_city | input text | yes | untuk input kota customer (digabung dalam field address)
 6. | input_customer_province | input text | yes | untuk input provinsi customer (digabung dalam field address)
 7. | input_customer_country | input text | yes | untuk input negara customer (digabung dalam field address)
-8. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
-9. | input_customer_password | input password | yes | untuk input password customer
-9. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
-
+8. | input_customer_gender | radio | yes | untuk input gender customer
+9. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
+10. | input_customer_password | input password | yes | untuk input password customer
+11. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
+12. | input_customer_dp | input image upload| no | untuk input display picture customer
 ### buttons :
 
 No.| object name | object type | desc
