@@ -13,7 +13,9 @@ mock up :
 
 --on progress--
 
-input :
+Form : form_create_customer
+
+inputs:
 
 No.| object name | object type | required| desc
 --- | --- | --- | --- | ---
@@ -27,3 +29,11 @@ No.| object name | object type | required| desc
 8. | input_customer_zip | input text | yes | untuk input kode pos alamat customer
 9. | input_customer_password | input password | yes | untuk input password customer
 9. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
+
+buttons :
+
+No.| object name | object type | desc
+--- | --- | --- | --- | ---
+1.| button_customer_submit | button submit | submit form 
+2.| button_customer_cancel | button | cancel and back to prev page
+3.| button_customer_reset | button | reset all input
