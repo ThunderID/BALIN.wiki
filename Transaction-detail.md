@@ -8,10 +8,10 @@ table : transaction_details
 No.| field name | data type | attribute | required | desc
 --- | --- | --- | --- | --- | ---
 1. | id | integer(10)| UNSIGNED | yes |  index id table transaction_details
-2. | transaction_id | FK : transaction | yes | data id transaksi
-3. | product_id | FK : Product |  yes | data id produk barang
-4. | qty | | yes | jumlah barang yang dibeli
-5. | price | yes | harga barang satuan saat pembelian
+2. | transaction_id | integer(10) | FK : transaction | yes | data id transaksi
+3. | product_id | integer(10) | FK : Product |  yes | data id produk barang
+4. | qty | integer | | yes | jumlah barang yang dibeli
+5. | price | double | | yes | harga barang satuan saat pembelian
 
 
 # View
