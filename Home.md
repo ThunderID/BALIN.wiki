@@ -1,3 +1,5 @@
 Welcome to the BALIN wiki!
 
-LL design
+* [LL design]
+    * [Customer](https://github.com/ThunderID/BALIN/wiki/Customer)
+    * [Courier](https://github.com/ThunderID/BALIN/wiki/Courier)
