@@ -116,6 +116,14 @@ No.| object name | object type |  desc
 7. | label_payment_detail |label (collection) | menampilkan data payment (if any)
 8. | label_shipping_detail |label (collection) | menampilkan data shipping
 
+
+### buttons:
+
+No.| object name | object type | desc
+--- | --- | --- | --- | ---
+1. | buton_validate_transaction | button | memvalidasi transaksi => isi table payment
+
+
 # Controller
 
 controller name : trasactionController
@@ -129,3 +137,12 @@ No.| name | desc
 3. | posStore | store data to transaction 
 
 Note :
+
+status enumerator :
+
+[0] cancel
+[1] pending => masih di cart
+[2] waiting for payment => sudah di checkout
+[3] processing => pembayaran telah divalidasi dan akan dikirm
+[3] shipping => pengiriman => punya kode dan tanggal pengiriman
+[4] delivered
