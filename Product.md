@@ -68,6 +68,7 @@ No.| object name  | desc
 2. | label_product_name | menampiklan nama barang
 4. | label_stock | (join table inventory) menampilkan jumlah stock barang
 5. | label_price | (join table product_price) menampilkan harga barang
+6. | label_description | desckipsi item
 
 ### buttons:
 
