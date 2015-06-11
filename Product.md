@@ -27,6 +27,7 @@ No.| Page name | View name | acl | desc
 1. | add product | create_product | admin | entri barang baru
 2. | edit product | create_product | admin | edit data barang 
 3. | product index | index_product | admin | lihat index data barang 
+4. | product detail | show_product | admin | detail product
 
 ## create_product 
 
@@ -45,6 +46,7 @@ No.| object name | object type | required| desc
 1. | input_product_sku | input text | yes | data sku
 2. | input_product_name | input text | yes | nama barang
 3. | input_description | text arrea | no | item desc
+4. | input_product_category | input tag | yes | pivot [product_Category]. input data product category
 
 No.| object name | object type | desc
 --- | --- | --- | --- | ---
@@ -72,6 +74,24 @@ No.| object name  | desc
 No.| object name  | desc
 --- | --- | --- 
 1. | detail | lihat detail barang (product show)
+
+
+## show_product 
+
+mock up :
+
+--on progress--
+
+### labels :
+
+No.| object name  | desc
+--- | --- | --- 
+1. | label_product_sku | menampilkan data sku barang
+2. | label_product_name | menampiklan nama barang
+4. | label_stock | (join table inventory) menampilkan jumlah stock barang
+5. | label_price | (join table product_price) menampilkan harga barang
+6. | picture_product | menampilkan gambar produk
+7. | label_product_Category | menampilkan semua data product category (join pivot table product_category)
 
 
 # Controller
