@@ -18,3 +18,9 @@ No.| Page | filters
  | | 2. (sort) date
 1.1.6 | transaction detail | 1. (where) ID Customer
  | | 2. (where) transaction id
+2. | product | 1. (sort) date
+ | | 2. (sort) price
+ | | 3. (sort) name
+3. | product detail | _
+4. | why join | _
+5. | logout | _
