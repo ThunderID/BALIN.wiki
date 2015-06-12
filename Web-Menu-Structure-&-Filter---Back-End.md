@@ -28,13 +28,13 @@ No.| Page | filters
 1.3.4.3.3 | edit category | update product category (where) product id
 1.4 | Transaksi | _
 1.4.1 | lihat | (sort) date
-| | (sort) status
+ | | (sort) status
 1.4.1.1 | detail | (where) transaction id
 1.4.2 | validasi pembayaran | create payment (where) transaction id
 1.4.3 | Transaksi kupon | (where) coupon_code
  | | (cheack balance) coupon_balance
 1.4.4 | kredit kupon | create coupon_creadits
-1.5 Pengiriman
+1.5 | Pengiriman | _
 1.5.1 | kurir | (sort) name
  | | (sort) status
 1.5.1.1 | tambah | _
