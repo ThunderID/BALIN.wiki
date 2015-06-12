@@ -13,3 +13,8 @@ No.| Page | filters
  | | 3. (sort) expired date
 1.1.3 | Cart | 1. (where) ID customer
  | | 2. (where) transaction id
+1.1.4 | checkout | _
+1.1.5 | transaction | 1. (where) ID Customer
+ | | 2. (sort) date
+1.1.6 | transaction detail | 1. (where) ID Customer
+ | | 2. (where) transaction id
