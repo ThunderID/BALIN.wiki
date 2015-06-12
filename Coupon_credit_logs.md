@@ -21,7 +21,7 @@ No.| Page name | View name | acl | desc
 --- | --- | --- | --- | ---
 1. | credit coupon balance | create_coupon_credit_log |  admin | menambahkan credit balance dari credit code
 2. | buy with coupon | create_coupon_credit_log | user, admin | mengurangi credit balance untuk pembelian item
-3. | coupon credit logs | index_coupon_credit_log | menampilkan semua log transaksi credit code
+3. | coupon credit logs | index_coupon_credit_log |user,admin |  menampilkan semua log transaksi credit code
 
 ## create_coupon_credit_log
 
