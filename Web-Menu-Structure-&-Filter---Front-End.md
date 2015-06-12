@@ -3,3 +3,13 @@
 
 filters :
 
+No.| Page | filters
+--- | --- | --- 
+1. | home | _
+1.1 | login | _
+1.1.1 | Profile | 1. (where) ID customer
+1.1.2 | Coupon details | 1. (where) coupon_code 
+ | | 2. (sort) date
+ | | 3. (sort) expired date
+1.1.3 | Cart | 1. (where) ID customer
+ | | 2. (where) transaction id
