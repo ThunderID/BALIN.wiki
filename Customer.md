@@ -23,6 +23,7 @@ No.| field name | data type | attribute | required | desc
 14. | coupon_code | varchar(255)|  | no |    unique customer's coupon code 
 15. | coupon_balance | double |  | no |    customer copun balance
 16. | remember_token | varchar(255)|  | no |    remember token
+17. | customer_type | integer(1)|  | yes|   admin or user biasa
 
 # View
 View description 
@@ -58,6 +59,7 @@ No.| object name | object type | required| desc
 11. | input_customer_password | input password | yes | untuk input password customer
 12. | input_customer_confirm_password | input password | yes | untuk input password customer confirm password
 13. | input_customer_dp | input image upload| no | untuk input display picture customer
+14. | input_customer_type | dropdown | yes (*) | *. admin. untuk edit profil di backend.
 ### buttons :
 
 No.| object name | object type | desc
