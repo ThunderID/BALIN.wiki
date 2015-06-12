@@ -19,6 +19,7 @@ No.| Page name | View name | acl | desc
 --- | --- | --- | --- | ---
 1. | add Courier | create_courier | admin | tambah data courier
 2. | edit courier | create_courier | admin | edit data courier
+3. | lihat courier | index_courier | admin | index data courier
 
 ## create_courier
 
@@ -43,7 +44,7 @@ No.| object name | object type | desc
 2.| button_courier_cancel | button | cancel and back to prev page
 3.| button_courier_reset | button | reset all input
 
-## show_courier
+## index_courier
 
 ### mock up :
 --on progress--
