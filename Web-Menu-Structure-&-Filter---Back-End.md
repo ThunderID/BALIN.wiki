@@ -46,7 +46,7 @@ No.| Page | filters
  | | (search) zip_code
 1.5.2.1 | detail | (where) shipping id
 1.5.2.2 | kirim barang | update shipping (shiping_code & shiping date) => input data pengiriman
-1.6 | Pelanggan |
+1.6 | Pelanggan | _
 1.6.1 | Lihat| (sort) join date
  | | (sort) name
  | | (filter) gender
