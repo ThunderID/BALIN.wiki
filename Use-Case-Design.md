@@ -1,1 +1,1 @@
-![https://github.com/ThunderID/BALIN/blob/master/Assets/use%20case.png](Use case)
+![https://raw.githubusercontent.com/ThunderID/BALIN/master/Assets/use%20case.png](Use case)
