@@ -1,4 +1,4 @@
-![backend](https://raw.githubusercontent.com/ThunderID/BALIN/00f81af58f885818d3ba106f7116632b28cec180/Designs/Web%20Menu%20Structure%20-%20backend.png)
+![backend](https://raw.githubusercontent.com/ThunderID/BALIN/master/Designs/Web%20Menu%20Structure%20-%20backend.png)
 
 
 filters :
@@ -7,6 +7,7 @@ No.| Page | filters
 --- | --- | --- 
 1. | login | _
 1.1. | Profile | (where) id customer
+1.2. | edit profile | (where) id customer
 1.2 | dashboard | 1. stok => (where) number_of stock = 0
  | | 2. top_selling => (sort) transaction_detail.qty
  | | 3. Latest_transaction => (sort) date
@@ -30,7 +31,11 @@ No.| Page | filters
 1.4.1 | lihat | (sort) date
  | | (sort) status
 1.4.1.1 | detail | (where) transaction id
-1.4.2 | validasi pembayaran | create payment (where) transaction id
+1.4.2 |  pembayaran | _
+1.4.2.1 | validasi | create payment (where) transaction id
+1.4.2.2 | Lihat data | payment index (sort) date
+ | | (search) name
+ | | (search) account_number
 1.4.3 | Transaksi kupon | (where) coupon_code
  | | (cheack balance) coupon_balance
 1.4.4 | kredit kupon | create coupon_creadits
