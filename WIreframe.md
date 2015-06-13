@@ -5,3 +5,6 @@
 
 ## product
 ![product](https://raw.githubusercontent.com/ThunderID/BALIN/master/Designs/layout/layout_product.JPG)
+
+## product - category
+https://raw.githubusercontent.com/ThunderID/BALIN/master/Designs/layout/layout_product_category.JPG
