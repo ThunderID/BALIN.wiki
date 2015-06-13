@@ -21,6 +21,8 @@ No.| Page | filters
  | | (sort) date
  | | (sort) price
  | | (search) name
+ | | (search) Sku
+ | | (search) categories
 1.3.4.1 | baru | _
 1.3.4.2 | edit | product id
 1.3.4.3 | detail | (where) product id
@@ -55,6 +57,65 @@ No.| Page | filters
 1.6.1 | Lihat| (sort) join date
  | | (sort) name
  | | (filter) gender
+ | | (search) name
 1.6.1.1 | detail | (where) customer id
 1.6.1.2 | edit | (where) customer id
 1.7 | logout | _
+
+### 1.3.4
+
+Name| desc
+--- | --- 
+search | name, sku, categories
+sort | name, date, price
+how much / page | 20
+current_page | 1
+
+
+### 1.4.1
+
+Name| desc
+--- | --- 
+search | _
+sort | status, date
+how much / page | 20
+current_page | 1
+
+
+### 1.4.2.2
+
+Name| desc
+--- | --- 
+search | name, account number
+sort | date
+how much / page | 20
+current_page | 1
+
+
+### 1.5.1
+
+Name| desc
+--- | --- 
+search | _
+sort | name, status
+how much / page | 10
+current_page | 1
+
+### 1.5.2
+
+Name| desc
+--- | --- 
+search | name, address, zip code
+sort | date, courier name
+how much / page | 20
+current_page | 1
+
+
+### 1.6.1
+
+Name| desc
+--- | --- 
+search | name, gender
+sort | name, join date
+how much / page | 20
+current_page | 1
