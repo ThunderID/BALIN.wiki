@@ -13,6 +13,8 @@ No.| Page | filters
  | | 3. (sort) expired date
 1.1.3 | Cart | 1. (where) ID customer
  | | 2. (where) transaction id
+ | | 3. (sort) product name
+ | | 4. (sort) product price
 1.1.4 | checkout | _
 1.1.5 | transaction | 1. (where) ID Customer
  | | 2. (sort) date
@@ -21,6 +23,8 @@ No.| Page | filters
 2. | product | 1. (sort) date
  | | 2. (sort) price
  | | 3. (sort) name
+ | | 4. (search) name
+ | | 5. (search) category
 3. | product detail | _
 4. | why join | _
 5. | logout | _
@@ -29,6 +33,33 @@ No.| Page | filters
 ### 1.1.2 
 name | desc
 --- | --- 
-search | 
-sort |
-how much / page |
+search | _
+sort | date, expired date
+how much / page | 20
+current_page | 1
+
+
+### 1.1.3 
+name | desc
+--- | --- 
+search | _
+sort | price, name
+how much / page | 10
+current_page | 1
+
+### 1.1.5
+name | desc
+--- | --- 
+search | _
+sort | date
+how much / page | 20
+current_page | 1
+
+
+### 2
+name | desc
+--- | --- 
+search | name, category
+sort | date, name, price
+how much / page | 9
+current_page | 1
