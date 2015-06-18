@@ -34,9 +34,7 @@ No.| Page | filters
 1.3.4.1 | baru | _
 1.3.4.2 | edit | product id
 1.3.4.3 | detail | (where) product id
-1.3.4.3.1 | edit stock | update stock (where) product id
-1.3.4.3.2 | edit price | update price (where) product id
-1.3.4.3.3 | edit category | update product category (where) product id
+1.3.4.3.1 | edit category | update product category (where) product id
 1.4 | Transaksi | _
 1.4.1 | lihat | (sort) date
  | | (sort) status
@@ -68,6 +66,7 @@ No.| Page | filters
  | | (search) name
 1.6.1.1 | detail | (where) customer id
 1.6.1.2 | edit | (where) customer id
+1.6.1.3 | create| [optional]
 1.7 | logout | _
 
 ### 1.3.4
