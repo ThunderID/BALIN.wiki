@@ -47,8 +47,15 @@ No.| object name | object type | desc
 
 No.| object name | object type | desc
 --- | --- | --- | --- | ---
-1.| button_courier_submit | button submit | submit form 
-2.| button_courier_cancel | button | cancel and back to prev page
+1.| button_submit | button submit | submit form 
+2.| button_cancel | button | cancel and back to prev page
+
+## index_inventory
+No.| object name | object type | desc
+--- | --- | --- | --- 
+1. | label_nama_product | label | menampilkan nama produk (join ke tabel products)
+2. | label_current_stock | label | menampilkan stock barang sekarang
+3. | label_sku | label | menampilkan nomer sku barang
 
 
 #Controller
