@@ -12,8 +12,16 @@ No.| Page | filters
  | | 2. top_selling => (sort) transaction_detail.qty
  | | 3. Latest_transaction => (sort) date
 1.3 | barang | _
-1.3.1 | pasang harga | (where) product id => product_price
-1.3.2 | tambah stok | (where) product id => inventory
+1.3.1 |  harga index | (sort) date
+ | | (sort)SKU
+ | | (search) SKU
+1.3.1.1 | harga edit| (where) product id => product_price
+1.3.1.2 | pasang harga | (where) product id => product_price
+1.3.2 | Inventori | (sort) date
+ | | (sort)SKU
+ | | (search) SKU
+1.3.2.1 | tambah stok | (where) product id => inventory
+1.3.2.2 | edit stok | (where) product id => inventory
 1.3.3 | Kategori | category
 1.3.3.1 | tambah | _
 1.3.3.2 | edit | (where) category id
