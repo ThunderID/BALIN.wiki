@@ -19,7 +19,9 @@ No.| Page | filters
 1.3.1.2 | pasang harga | (where) product id => product_price
 1.3.2 | Inventori | (sort) date
  | | (sort)SKU
+ | | (sort)name
  | | (search) SKU
+ | | (search) Name
 1.3.2.1 | tambah stok | (where) product id => inventory
 1.3.2.2 | edit stok | (where) product id => inventory
 1.3.3 | Kategori | category
@@ -69,11 +71,29 @@ No.| Page | filters
 1.6.1.3 | create| [optional]
 1.7 | logout | _
 
-### 1.3.4
+### 1.3.1
 
 Name| desc
 --- | --- 
-search | name, sku, categories
+search | sku
+sort | date, sku, product name
+how much / page | 20
+current_page | 1
+
+### 1.3.2
+
+Name| desc
+--- | --- 
+search | sku, name
+sort | date, sku, name
+how much / page | 20
+current_page | 1
+
+### 1.3.2
+
+Name| desc
+--- | --- 
+search | name, sku
 sort | name, date, price
 how much / page | 20
 current_page | 1
