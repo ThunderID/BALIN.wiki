@@ -41,6 +41,8 @@ No.| object name | object type | required| desc
 1. | Input_sku | input text | yes | input sku barang
 2. | Price | input number | yes | harga barang
 3. | Promo_price | input number | yes | harga promo barang
+4. | start_date| input date| yes | tanggal berlaku
+5. | end_date| input date| yes | tanggal berakhir
 
 No.| object name | object type | desc
 --- | --- | --- | --- 
