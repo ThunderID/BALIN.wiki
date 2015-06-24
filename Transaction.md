@@ -9,15 +9,13 @@ No.| field name | data type | attribute | required | desc
 --- | --- | --- | --- | --- | ---
 1. | id | integer(10)| UNSIGNED | yes |  index id table transactions
 2. | customer_id | integer(10) | FK : customers | yes | id customer
-3. | trasaction_date | date | | yes | tanggal transaksi
+3. | date | date | | yes | tanggal transaksi
 4. | coupon_code | varchar(255) |  | no | data dari tabel customer
 5. | unique_number | integer (4) | | yes | nomor unik untuk kode transaksi
-6. | shipping_cost | double |  | yes | biaya pengiriman
-7. | total_payment | double | | yes | total biaya transaksi 
-8. | shipping_id | integer(10) | FK : shipping | yes | id pengiriman barang (tabel shipping)
-9. | payment_id | integer(10) | FK : payment | yes | id pembayaran (table payment)
-10. | transaction_detail_id | integer(10) | FK : transaction_detail | yes | id detail transaksi (table transaction_detail)
-11. | customer_name | varchar(255) |  | yes | data nama customer (from table customer)
+6. | total_product_price| double | | yes | total biaya harga barang dibeli
+7. | shipping_cost | double |  | no| biaya pengiriman
+8. | total_discount| double | | no| total discount
+9. | total_price | double | | yes | total biaya yang harus dibayar customer
 
 # View
 View description 
