@@ -144,5 +144,5 @@ status enumerator :
 [1] pending => masih di cart
 [2] waiting for payment => sudah di checkout
 [3] processing => pembayaran telah divalidasi dan akan dikirm
-[3] shipping => pengiriman => punya kode dan tanggal pengiriman
-[4] delivered
+[4] shipping => pengiriman => punya kode dan tanggal pengiriman
+[5] delivered
