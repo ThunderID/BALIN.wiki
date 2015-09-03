@@ -4,6 +4,8 @@ tambah tabel logs
 buat ganti info profile
 
 
-*. table courier
+*.tambah table courier_detail
 + alamat
 + contact
++ nama office
+fk -> courier
