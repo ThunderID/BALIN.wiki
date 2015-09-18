@@ -144,3 +144,6 @@ status enumerator :
 [3] processing => pembayaran telah divalidasi dan akan dikirm
 [4] shipping => pengiriman => punya kode dan tanggal pengiriman
 [5] delivered
+
+
+status hanya bisa dirubah sampai level 2. setelah di bayar, tdk bs diganti statusnya -> mengikuti alur sistem.
