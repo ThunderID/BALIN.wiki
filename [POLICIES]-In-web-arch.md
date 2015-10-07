@@ -6,7 +6,7 @@
 * Debit : + point for user 
 * Credit : - point from user
 
-### Stock :8ball: 
+### Stock :
 * Current stock : describe as displayed stock
 * on hold stock : stock added to customer cart and waiting for payment
 * reserved stock : stock has been paid and waiting to be ship
@@ -25,3 +25,6 @@
 * Validated : transaction has been paid by customer
 * shipping : sending product to customer
 * completed : done
+
+
+:8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: 
