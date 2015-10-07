@@ -3,7 +3,7 @@
 * Buy : did by BALIN
 
 ### Point Log type : 
-* Debit : + point for user |
+* Debit : + point for user 
 * Credit : - point from user
 
 ### Stock :
