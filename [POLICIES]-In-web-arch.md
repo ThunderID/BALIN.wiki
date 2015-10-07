@@ -21,7 +21,7 @@
 
 ### status
 * draft : can be edited (add or remove product / product qty) | expire in 1x24H
-* finalized : transaction has been committed | expire in 7x24H
+* finalized : transaction has been committed | no more edit | expire in 7x24H
 * Validated : transaction has been paid by customer
 * shipping : sending product to customer
 * completed : done
