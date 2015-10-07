@@ -9,4 +9,4 @@ Point Log type :
 Stock :
 * Current stock : describe as displayed stock
 * on hold stock : stock added to customer cart and waiting for payment
-* reserverd stock : stock has been paid and waiting to be ship
+* reserved stock : stock has been paid and waiting to be ship
