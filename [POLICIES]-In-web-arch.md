@@ -1,9 +1,12 @@
 Transaction type : 
-Sell, did by user
-Buy, did by BALIN
+* Sell : did by user
+* Buy : did by BALIN
 
 Point Log type : 
-Debit, + point for user
-Credit, - point from user
+* Debit : + point for user |
+* Credit : - point from user
 
-Current stock, describe as displayed stock
+Stock :
+* Current stock : describe as displayed stock
+* on hold stock : stock added to customer cart and waiting for payment
+* reserverd stock : stock has been paid and waiting to be ship
