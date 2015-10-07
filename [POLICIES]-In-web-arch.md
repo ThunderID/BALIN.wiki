@@ -26,5 +26,3 @@
 * shipping : sending product to customer
 * completed : done
 
-
-:8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: :8ball: 
