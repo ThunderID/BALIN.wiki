@@ -6,6 +6,9 @@
 * Debit : + point for user 
 * Credit : - point from user
 
+### Price :
+* Promo price displayed as price has been cut off discount. 
+
 ### Stock :
 * Current stock : describe as displayed stock
 * on hold stock : stock added to customer cart and waiting for payment
@@ -13,6 +16,7 @@
 
 ### Formulas :
 * transaction amount = sum((price - discount) * quantity) - (referral_discount* (sum((price - discount) * quantity))) + shipping cost
+* transaction detail discount = current price - current promo price
 
 ### Transaction sequence:
 * draft : save to cart
