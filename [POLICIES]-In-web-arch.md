@@ -11,6 +11,9 @@
 * on hold stock : stock added to customer cart and waiting for payment
 * reserved stock : stock has been paid and waiting to be ship
 
+### Formulas :
+* transaction amount = sum((price - discount) * quantity) - (referral_discount* (sum((price - discount) * quantity))) + shipping cost
+
 ### Transaction sequence:
 * draft : save to cart
 * checkout
