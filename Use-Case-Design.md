@@ -2,6 +2,6 @@
 
 Legend 
 
-RED LINE : what can only accesed by admin
+RED LINE : what can only accessed by admin
 
-ORANGE LINE : what can accessed by user if succesfully login
+ORANGE LINE : what can accessed by user if successfully login
